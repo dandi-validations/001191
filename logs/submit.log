@@ -1,0 +1,227 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:41:22+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:41:22+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001191 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001191 --output ./derivatives bash './code/run.sh' '.' '001191' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001191/draft/dandiset.yaml?versionId=PnfJHKSagHumdgd_Z9Qkb3nyitCRakSj'"...
+2026-12-13T04:41:22+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001191 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-747825/sub-747825_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-751596/sub-751596_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-747815/sub-747815_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-754603/sub-754603_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-747829/sub-747829_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-754604/sub-754604_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-757088/sub-757088_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-753020/sub-753020_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-755830/sub-755830_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-755828/sub-755828_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-747816/sub-747816_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-747824/sub-747824_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-754605/sub-754605_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-751594/sub-751594_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-879440/sub-879440_ses-ecephys-879440-2026-08-17-15-10-44_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-865073/sub-865073_ses-ecephys-865073-2026-08-10-09-36-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-865073/sub-865073_ses-ecephys-865073-2026-08-11-10-14-44_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-865934/sub-865934_ses-ecephys-865934-2026-08-10-17-40-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001191/sub-865934/sub-865934_ses-ecephys-865934-2026-08-11-16-02-41_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 19)
+Registered 19 of 19 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001191 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:41:30,561 [    INFO] Validating 19 files
+2026-12-13 04:41:51,721 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:55,604 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:55,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:56,620 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:57,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:57,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:58,492 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:58,871 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:42:31,679 [    INFO] [1/19] sub-865073/sub-865073_ses-ecephys-865073-2026-08-10-09-36-13_ecephys.nwb: 8 issues
+2026-12-13 04:42:40,714 [    INFO] [2/19] sub-757088/sub-757088_ecephys.nwb: 7 issues
+2026-12-13 04:42:59,338 [    INFO] [3/19] sub-751594/sub-751594_ecephys.nwb: 7 issues
+2026-12-13 04:43:20,225 [    INFO] [4/19] sub-747816/sub-747816_ecephys.nwb: 7 issues
+2026-12-13 04:43:25,790 [    INFO] [5/19] sub-747829/sub-747829_ecephys.nwb: 7 issues
+2026-12-13 04:43:31,444 [    INFO] [6/19] sub-865073/sub-865073_ses-ecephys-865073-2026-08-11-10-14-44_ecephys.nwb: 8 issues
+2026-12-13 04:43:40,850 [    INFO] [7/19] sub-747824/sub-747824_ecephys.nwb: 7 issues
+2026-12-13 04:43:46,422 [    INFO] [8/19] sub-747815/sub-747815_ecephys.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'eye_tracking' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:44:21,258 [    INFO] [9/19] sub-865934/sub-865934_ses-ecephys-865934-2026-08-11-16-02-41_ecephys.nwb: 8 issues
+2026-12-13 04:44:26,479 [    INFO] [10/19] sub-751596/sub-751596_ecephys.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:45:03,397 [    INFO] [11/19] sub-754603/sub-754603_ecephys.nwb: 7 issues
+2026-12-13 04:45:06,627 [    INFO] [12/19] sub-754605/sub-754605_ecephys.nwb: 7 issues
+2026-12-13 04:45:06,773 [    INFO] [13/19] sub-865934/sub-865934_ses-ecephys-865934-2026-08-10-17-40-07_ecephys.nwb: 8 issues
+2026-12-13 04:45:08,103 [    INFO] [14/19] sub-753020/sub-753020_ecephys.nwb: 7 issues
+2026-12-13 04:45:11,679 [    INFO] [15/19] sub-747825/sub-747825_ecephys.nwb: 10 issues
+2026-12-13 04:45:12,913 [    INFO] [16/19] sub-754604/sub-754604_ecephys.nwb: 7 issues
+2026-12-13 04:45:29,793 [    INFO] [17/19] sub-755830/sub-755830_ecephys.nwb: 7 issues
+2026-12-13 04:45:46,834 [    INFO] [18/19] sub-879440/sub-879440_ses-ecephys-879440-2026-08-17-15-10-44_ecephys.nwb: 6 issues
+2026-12-13 04:46:07,010 [    INFO] [19/19] sub-755828/sub-755828_ecephys.nwb: 7 issues
+2026-12-13 04:46:08,563 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 157
+By severity:
+  WARNING: 138
+  INFO: 19
+By validator:
+  nwbinspector: 138
+  dandi: 19
+By standard:
+  N/A: 138
+  DANDI-LAYOUT: 19
+2026-12-13 04:46:08,563 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.41.27Z-4099.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 04:46:09,341 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.46.09Z-10398.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001191/001191/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001191/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:46:12+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001191 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001191 --output ./derivatives bash './code/run.sh' '.' '001191' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001191/draft/dandiset.yaml?versionId=PnfJHKSagHumdgd_Z9Qkb3nyitCRakSj'
+Log files location: ./logs/duct_
+Wall Clock Time: 290.058 sec
+Memory Peak Usage (RSS): 14.6 GB
+Memory Average Usage (RSS): 9.2 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 37.1 GB
+Memory Peak Percentage: 86.70%
+Memory Average Percentage: 53.99%
+CPU Peak Usage: 484.20%
+Average CPU Usage: 195.83%
+

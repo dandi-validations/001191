@@ -1,0 +1,131 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:41:30,561 [    INFO] Validating 19 files
+2026-12-13 04:41:51,721 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:55,604 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:55,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:56,620 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:57,140 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:57,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:58,492 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:41:58,871 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:42:31,679 [    INFO] [1/19] sub-865073/sub-865073_ses-ecephys-865073-2026-08-10-09-36-13_ecephys.nwb: 8 issues
+2026-12-13 04:42:40,714 [    INFO] [2/19] sub-757088/sub-757088_ecephys.nwb: 7 issues
+2026-12-13 04:42:59,338 [    INFO] [3/19] sub-751594/sub-751594_ecephys.nwb: 7 issues
+2026-12-13 04:43:20,225 [    INFO] [4/19] sub-747816/sub-747816_ecephys.nwb: 7 issues
+2026-12-13 04:43:25,790 [    INFO] [5/19] sub-747829/sub-747829_ecephys.nwb: 7 issues
+2026-12-13 04:43:31,444 [    INFO] [6/19] sub-865073/sub-865073_ses-ecephys-865073-2026-08-11-10-14-44_ecephys.nwb: 8 issues
+2026-12-13 04:43:40,850 [    INFO] [7/19] sub-747824/sub-747824_ecephys.nwb: 7 issues
+2026-12-13 04:43:46,422 [    INFO] [8/19] sub-747815/sub-747815_ecephys.nwb: 7 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'eye_tracking' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:44:21,258 [    INFO] [9/19] sub-865934/sub-865934_ses-ecephys-865934-2026-08-11-16-02-41_ecephys.nwb: 8 issues
+2026-12-13 04:44:26,479 [    INFO] [10/19] sub-751596/sub-751596_ecephys.nwb: 6 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'corneal_reflection' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'ellipse' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/common/table.py:559: UserWarning: An attribute 'name' already exists on DynamicTable 'pupil' so this column cannot be accessed as an attribute, e.g., table.name; it can only be accessed using other methods, e.g., table['name'].
+  self.__set_table_attr(col)
+2026-12-13 04:45:03,397 [    INFO] [11/19] sub-754603/sub-754603_ecephys.nwb: 7 issues
+2026-12-13 04:45:06,627 [    INFO] [12/19] sub-754605/sub-754605_ecephys.nwb: 7 issues
+2026-12-13 04:45:06,773 [    INFO] [13/19] sub-865934/sub-865934_ses-ecephys-865934-2026-08-10-17-40-07_ecephys.nwb: 8 issues
+2026-12-13 04:45:08,103 [    INFO] [14/19] sub-753020/sub-753020_ecephys.nwb: 7 issues
+2026-12-13 04:45:11,679 [    INFO] [15/19] sub-747825/sub-747825_ecephys.nwb: 10 issues
+2026-12-13 04:45:12,913 [    INFO] [16/19] sub-754604/sub-754604_ecephys.nwb: 7 issues
+2026-12-13 04:45:29,793 [    INFO] [17/19] sub-755830/sub-755830_ecephys.nwb: 7 issues
+2026-12-13 04:45:46,834 [    INFO] [18/19] sub-879440/sub-879440_ses-ecephys-879440-2026-08-17-15-10-44_ecephys.nwb: 6 issues
+2026-12-13 04:46:07,010 [    INFO] [19/19] sub-755828/sub-755828_ecephys.nwb: 7 issues
+2026-12-13 04:46:08,563 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 157
+By severity:
+  WARNING: 138
+  INFO: 19
+By validator:
+  nwbinspector: 138
+  dandi: 19
+By standard:
+  N/A: 138
+  DANDI-LAYOUT: 19
+2026-12-13 04:46:08,563 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.41.27Z-4099.log
+2026-12-13 04:46:09,341 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.46.09Z-10398.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
